@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+PyMuPDF
+openai
+scikit-learn
+Pillow
